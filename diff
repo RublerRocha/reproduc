@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podcast - Hipófise da Palometa</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 40px;">
+  <h2>🎙️ Podcast: Remoção de Hipófise de Palometa</h2>
+  <audio controls style="width: 100%; max-width: 600px;">
+    <source src="SFT56JMEXTTGI.mp4" type="audio/mp4">
+    Seu navegador não suporta áudio.
+  </audio>
+</body>
+</html>
